@@ -1,0 +1,2 @@
+This is my first GitHub project for COMP 141.
+Homework 7 - Git and GitHub.
